@@ -61,6 +61,7 @@ const App = () => {
   );
 }
 
+// UI Improvement
 const styles = StyleSheet.create({
   container: {
     flex: 1,
